@@ -1,0 +1,3 @@
+### Test server is running
+GET http://localhost:5000/
+
